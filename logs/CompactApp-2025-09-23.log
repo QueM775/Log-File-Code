@@ -1,0 +1,3 @@
+11:02:02.016 ERROR CompactApp:9128 Database connection lost → {"host":"db-server","port":5432}
+11:02:02.016 WARN  CompactApp:9128 Memory usage high → {"percent":85,"threshold":80}
+11:02:02.017 INFO  CompactApp:9128 Background job completed → {"jobId":"backup-001","duration":"2.5s"}

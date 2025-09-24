@@ -1,0 +1,29 @@
+[2025-09-23T14:54:35.378Z] [ERROR] [TestApp:17904] This is an error message | {"errorCode":500}
+[2025-09-23T14:54:35.379Z] [WARN] [TestApp:17904] This is a warning message | {"warningType":"deprecated"}
+[2025-09-23T14:54:35.379Z] [INFO] [TestApp:17904] This is an info message | {"userId":123}
+[2025-09-23T14:54:35.380Z] [DEBUG] [TestApp:17904] This is a debug message | {"debugData":"test"}
+[2025-09-23T14:54:35.380Z] [ERROR] [TestApp:17904] ERROR message (should show)
+[2025-09-23T14:54:35.381Z] [ERROR] [TestApp:17904] ERROR message (should show)
+[2025-09-23T14:54:35.381Z] [WARN] [TestApp:17904] WARN message (should show)
+[2025-09-23T14:54:35.382Z] [ERROR] [TestApp:17904] ERROR message (should show)
+[2025-09-23T14:54:35.383Z] [WARN] [TestApp:17904] WARN message (should show)
+[2025-09-23T14:54:35.383Z] [INFO] [TestApp:17904] INFO message (should show)
+[2025-09-23T14:54:35.383Z] [DEBUG] [TestApp:17904] DEBUG message (should show)
+[2025-09-23T14:54:35.384Z] [DEV] [TestApp:17904] DEV message (should show)
+[2025-09-23T14:54:35.384Z] [DEV] [TestApp:17904] Console.log captured | {"args":["This console.log should be captured by the logger"]}
+[2025-09-23T14:54:35.384Z] [WARN] [TestApp:17904] Console.warn captured | {"args":["This console.warn should be captured by the logger"]}
+[2025-09-23T14:54:35.385Z] [INFO] [TestApp:17904] Final test message for file logging
+[2025-09-23 11:05:32.772] [ERROR] [TestApp:3156] Payment processing failed | {"userId":123,"errorCode":"CARD_DECLINED","amount":99.99}
+[2025-09-23 11:05:32.773] [WARN] [TestApp:3156] API rate limit approaching | {"remaining":10,"resetTime":"14:30:00"}
+[2025-09-23 11:05:32.774] [INFO] [TestApp:3156] User login successful | {"userId":123,"method":"oauth","ip":"192.168.1.1"}
+[2025-09-23 11:05:32.774] [DEBUG] [TestApp:3156] Database query executed | {"query":"SELECT * FROM users","duration":"45ms"}
+[2025-09-23 11:05:32.774] [ERROR] [TestApp:3156] Critical system failure | {"service":"database"}
+[2025-09-23 11:05:32.775] [ERROR] [TestApp:3156] Authentication failed | {"attempts":3}
+[2025-09-23 11:05:32.775] [WARN] [TestApp:3156] Memory usage high | {"percent":85}
+[2025-09-23 11:05:32.776] [ERROR] [TestApp:3156] Service unavailable | {"status":503}
+[2025-09-23 11:05:32.776] [WARN] [TestApp:3156] SSL certificate expiring | {"days":7}
+[2025-09-23 11:05:32.776] [INFO] [TestApp:3156] User session created | {"sessionId":"abc123"}
+[2025-09-23 11:05:32.777] [DEBUG] [TestApp:3156] Cache hit | {"key":"user:123"}
+[2025-09-23 11:05:32.778] [DEV] [TestApp:3156] Console.log captured | {"args":["This console.log should be captured by the logger"]}
+[2025-09-23 11:05:32.778] [WARN] [TestApp:3156] Console.warn captured | {"args":["This console.warn should be captured by the logger"]}
+[2025-09-23 11:05:32.778] [INFO] [TestApp:3156] Final verification message | {"test":"complete","timestamp":"2025-09-23T15:05:32.778Z"}

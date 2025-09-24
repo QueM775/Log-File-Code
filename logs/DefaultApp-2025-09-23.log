@@ -1,0 +1,4 @@
+[2025-09-23 11:02:02.013] [ERROR] [DefaultApp:9128] Payment failed | {"userId":123,"errorCode":"CARD_DECLINED","amount":99.99}
+[2025-09-23 11:02:02.014] [WARN] [DefaultApp:9128] API rate limit approaching | {"remaining":10,"resetTime":"14:30:00"}
+[2025-09-23 11:02:02.015] [INFO] [DefaultApp:9128] User logged in successfully | {"userId":123,"method":"oauth","ip":"192.168.1.1"}
+[2025-09-23 11:02:02.015] [DEBUG] [DefaultApp:9128] Cache miss for user data | {"userId":123,"cacheKey":"user:123:profile"}
